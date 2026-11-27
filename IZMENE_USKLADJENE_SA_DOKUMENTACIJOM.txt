@@ -1,0 +1,25 @@
+IZMENE URAĐENE U PROJEKTU
+
+1. Terminologija operacija usklađena je sa dokumentacijom:
+   LOGIN -> PRIJAVI_DERMATOLOG
+   ADD -> KREIRAJ
+   UPDATE -> PROMENI
+   DELETE -> OBRISI
+   GET -> PRETRAZI
+   SHOW -> VRATI_LISTU
+
+2. Preimenovane su klase sistemskih operacija i metode Controller-a.
+
+3. Za TipPacijenta dodate su operacije:
+   PROMENI_TIP_PACIJENTA
+   OBRISI_TIP_PACIJENTA
+   PRETRAZI_TIP_PACIJENTA
+
+4. Za Specijalizaciju dodate su operacije:
+   PROMENI_SPECIJALIZACIJU
+   OBRISI_SPECIJALIZACIJU
+   PRETRAZI_SPECIJALIZACIJU
+
+5. Dopunjeni su Operation, serverski Controller, ClientHandler i ClientController.
+
+6. Ispravljeni su getWhereRb() u TipPacijenta i Specijalizacija da pretraga jednog objekta koristi primarni ključ.
